@@ -30,13 +30,11 @@ A dedicated, clean workspace focused entirely on time-series forecasting.
 
 ## 📊 Dashboard Previews
 
-## 📊 Dashboard Previews
-
 ### Page 1: Retail Sales & Profit Analysis Dashboard
-![Retail Sales & Profit Analysis](Retail%20Sales%20&%20Profit%20Analysis%20Dashboard.jpeg)
+![Retail Sales & Profit Analysis](Dashboard/Retail%20Sales%20&%20Profit%20Analysis%20Dashboard.jpeg)
 
 ### Page 2: Retail Sales Performance & 120-Day Forecast
-![Retail Sales Performance & Forecast](120%20days%20Forecast%20Dashboard.jpeg)
+![Retail Sales Performance & Forecast](Dashboard/120%20days%20Forecast%20Dashboard.jpeg)
 
 ---
 
