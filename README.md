@@ -31,10 +31,12 @@ A dedicated, clean workspace focused entirely on time-series forecasting.
 ## 📊 Dashboard Previews
 
 ### Page 1: Retail Sales & Profit Analysis Dashboard
-![Retail Sales & Profit Analysis](Dashboard/Retail%20Sales%20&%20Profit%20Analysis%20Dashboard.jpeg)
+<img width="1189" height="673" alt="WhatsApp Image 2026-07-01 at 02 22 46 (1)" src="https://github.com/user-attachments/assets/7b5a68cb-79e8-465e-881b-3d5025a08f4b" />
+
 
 ### Page 2: Retail Sales Performance & 120-Day Forecast
-![Retail Sales Performance & Forecast](Dashboard/120%20days%20Forecast%20Dashboard.jpeg)
+<img width="1264" height="672" alt="WhatsApp Image 2026-07-01 at 02 23 25 (1)" src="https://github.com/user-attachments/assets/99f5c78d-3149-47f2-b0c5-ceef9a76633e" />
+
 
 ---
 
