@@ -1,6 +1,6 @@
 # 📈 Retail Performance & Predictive Forecasting Report
 
-**Prepared By:** Muhammed Thaha Uwais & NL Bhashita  
+**Prepared By:** NNL Bhashita  
 **Target Stakeholders:** Operations Directors, Inventory Managers, & Executive Leadership  
 **Data Sources:** Structured Retail Transaction Logs via MySQL & Power BI Predictive Analytics Engine  
 
